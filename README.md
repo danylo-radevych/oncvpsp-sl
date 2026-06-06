@@ -7,6 +7,6 @@ Regenerated with Hamann's
 [ONCVPSP](https://github.com/oncvpsp/oncvpsp.git) 
 version 3.3.1 code based on the 
 input from the corresponding [PseudoDojo](https://www.pseudo-dojo.org/) 
-pseudopotentials [NC SR v0.5 stringent].
+pseudopotentials.
 
 *Maintained by D. Radevych*
