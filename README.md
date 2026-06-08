@@ -9,4 +9,3 @@ version 3.3.1 code based on the
 input from the corresponding [PseudoDojo](https://www.pseudo-dojo.org/) 
 pseudopotentials.
 
-*Maintained by [D. Radevych](mailto:dradevyc@gmu.edu)*
