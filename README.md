@@ -1,4 +1,4 @@
-# ONCVPSP_SL
+# ONCVPSP-SL
 
 Optimized Norm-Conserving Vanderbilt Pseudopotentials (ONCVPSPs) 
 containing explicit semilocal (SL) parts in the PP_SEMILOCAL block, 
