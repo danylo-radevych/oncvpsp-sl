@@ -1,7 +1,7 @@
 #!/bin/bash
 
 NAME=$1
-NAME=${NAME%.upf}
+NAME=${NAME%.out}
 
 echo $NAME
 sed -n '/Begin\ PSP_UPF/,/END_PSP/{
