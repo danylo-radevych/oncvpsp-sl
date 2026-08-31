@@ -1,9 +1,11 @@
 #!/bin/bash
 
 NAME=$1
+NAME=${NAME%.upf}
 
-sed -n '/<PP_INPUTFILE>/,/END_PSP/{
+echo $NAME
+sed -n '/<PP_INPUTFILE>/,/<\/PP_INPUTFILE>/{
   /<PP_INPUTFILE>/b 
   /<\/PP_INPUTFILE>/b 
-  ip 
+  p 
 }' $NAME.upf > $NAME.in
